@@ -1,0 +1,1 @@
+The blog post about this project went live a few minutes ago, on May 7, 2015: [http://www.prooffreader.com/2015/05/most-characteristic-words-in-pro-and.html](Most characteristic words in pro- and anti-feminist tweets)
